@@ -20,7 +20,7 @@ public class CourseController {
           new Course(1L,"Learn AWS","in28Minutes"),
                 new Course(2L,"Learn DevOps","in28Minutes"),
                 new Course(3L,"Learn Azure","in28Minutes"),
-                new Course(4L,"Learn Azure","in28Minutes")
+                new Course(4L,"Learn Azure","in28")
         );
     }
 
